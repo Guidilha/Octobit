@@ -1,3 +1,21 @@
 /* =========================================================
    EQUIPE (Monark — LP-8, LP-9)
    ========================================================= */
+/* espaço entre um setor e outro */
+.team-sector + .team-sector { margin-top: 56px; }
+
+/* nome do setor com a barrinha roxa do lado */
+.team-sector__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-left: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+/* grade onde os cards dos membros vão entrar (5 por linha) */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
