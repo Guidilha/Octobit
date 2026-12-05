@@ -1,0 +1,140 @@
+/* =========================================================
+   BASE — variáveis, reset, botões e estilos comuns às seções
+   Paleta baseada em octobitjr.com (tema escuro + roxo)
+   ========================================================= */
+
+:root {
+  /* Fundos */
+  --bg:          #0e0f11;   /* fundo principal  (oklch 0.15) */
+  --bg-alt:      #15161a;   /* seções alternadas            */
+  --surface:     #1b1c20;   /* cards            (oklch 0.19) */
+  --surface-2:   #25262b;   /* hover / inputs   (oklch 0.24) */
+  --border:      rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* Texto */
+  --text:        #eeeff1;   /* (oklch 0.95) */
+  --text-muted:  #a6a8ad;   /* (oklch 0.72) */
+  --text-dim:    #7a7c82;   /* (oklch 0.55) */
+
+  /* Destaque roxo */
+  --primary:       #9b5de5; /* (oklch 0.60 0.16 300) */
+  --primary-light: #c79bff; /* (oklch 0.75 0.15 300) */
+  --primary-alt:   #9a8cf3; /* lilás-azulado do site */
+  --primary-glow:  rgba(155, 93, 229, 0.35);
+  --gradient: linear-gradient(135deg, var(--primary-light), var(--primary) 60%, var(--primary-alt));
+
+  /* Layout */
+  --container: 1160px;
+  --radius:    14px;
+  --radius-sm: 8px;
+  --header-h:  72px;
+  --transition: 0.25s ease;
+
+  --font: "Inter", Helvetica, Arial, sans-serif;
+}
+
+/* ---------- Reset básico ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.accent { color: var(--primary-light); }
+
+.gradient-text {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), border-color var(--transition);
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn--primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 24px -8px var(--primary-glow);
+}
+.btn--primary:hover { background: #8a4bd8; box-shadow: 0 12px 30px -8px var(--primary-glow); }
+
+.btn--ghost {
+  background: transparent;
+  border-color: var(--border-strong);
+}
+.btn--ghost:hover { border-color: var(--primary-light); color: var(--primary-light); }
+
+.btn--sm { padding: 10px 18px; font-size: 0.875rem; }
+.btn--block { width: 100%; }
+
+/* ---------- Tags ---------- */
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(155, 93, 229, 0.12);
+  border: 1px solid rgba(155, 93, 229, 0.35);
+  color: var(--primary-light);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.tag--sm { padding: 4px 10px; font-size: 0.72rem; }
+
+
+/* =========================================================
+   SEÇÕES GENÉRICAS
+   ========================================================= */
+.section { padding: 110px 0; }
+.section--alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+
+.section__header { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+.section__eyebrow {
+  display: inline-block;
+  color: var(--primary-light);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 12px;
+}
+.section__title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.section__subtitle { color: var(--text-muted); margin-top: 12px; }
