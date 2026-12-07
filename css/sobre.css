@@ -1,3 +1,25 @@
 /* =========================================================
    SOBRE NÓS (tai — LP-5, LP-6, LP-7)
    ========================================================= */
+/* tres colunas para cada topico e texto justificado*/
+.aboutUs-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+
+  p {
+   text-align: justify;
+  }
+}
+
+/* topicos com a barrinha roxa no topo */
+.aboutUs-sector {
+  border-top: 3px solid var(--primary);
+  padding-top: 24px;
+}
+
+.aboutUs-sector__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
