@@ -1,3 +1,35 @@
 /* =========================================================
    CONTATO (tai — LP-12 a LP-15)
    ========================================================= */
+/* informações de contato e formulário em duas colunas */
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 64px;
+  align-items: stretch;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.contact-info__title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.contact-info__text {
+   color: var(--text-muted);
+}
+
+.contact-info__ps {
+   color: var(--text-dim);
+   font-style: italic;
+}
