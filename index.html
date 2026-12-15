@@ -77,10 +77,43 @@
                 <p>O diagnóstico é gratuito e não tem compromisso. Em uma conversa, você já sai sabendo exatamente o que precisa pra modernizar sua operação.</p>
                 <p class="contact-info__ps">PS: a Octobit Jr. une o rigor técnico da USP com o custo de uma empresa júnior. Sem compromisso, sem enrolação.</p>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- LP-13: Forms para entrar em contato (só visual) -->
+              <!-- LP-13: Forms para entrar em contato (só visual) -->
+              <form class="contact-form">
+                <div class="contact-form__field">
+                  <label for="name">Nome</label>
+                  <input id="name" name="name" type="text" placeholder="Seu nome" required />
+                </div>
+
+                <div class="contact-form__field">
+                  <label for="company">Empresa</label>
+                  <input id="company" name="company" type="text" placeholder="Sua empresa" />
+                </div>
+
+                <div class="contact-form__field">
+                  <label for="email">E-mail</label>
+                  <input id="email" name="email" type="email" placeholder="Seu e-mail" required />
+                </div>
+
+                <div class="contact-form__field">
+                  <label for="phone">Telefone</label>
+                  <input id="phone" name="phone" type="tel" placeholder="(00) 00000-0000" />
+                </div>
+
+                <div class="contact-form__field contact-form__field--full">
+                  <label for="message">Mensagem</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Como podemos ajudar a alavancar seu negócio?"
+                    required
+                  ></textarea>
+                </div>
+
+                <button class="btn btn--primary" type="submit">
+                  Solicitar orçamento gratuito
+                </button>
+              </form>
         <!-- LP-14: Gmail -->
         <!-- LP-15: WhatsApp -->
       </div>
