@@ -1,3 +1,62 @@
 /* =========================================================
    HERO (Monark — LP-3, LP-4)
    ========================================================= */
+/* LP-3: fundo personalizado do hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: calc(var(--header-h) + 40px) 0 80px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 60% 50% at 70% 30%, rgba(155, 93, 229, 0.50), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 20% 80%, rgba(154, 140, 243, 0.32), transparent 70%),
+    var(--bg);
+}
+
+/* grade sutil por cima do fundo */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+  pointer-events: none;
+}
+
+/* LP-4: texto do hero, alinhado à direita */
+.hero__inner { position: relative; display: flex; justify-content: flex-end; }
+
+.hero__content { max-width: 640px; text-align: right; }
+
+.hero__title {
+  font-size: 4.8rem;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 24px 0 32px;
+}
+
+/* primeiro subtexto: roxo claro e mais forte */
+.hero__lead {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--primary-light);
+  margin-bottom: 28px;
+}
+
+/* segundo subtexto: cinza e mais leve */
+.hero__text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+.hero__actions { display: flex; gap: 14px; justify-content: flex-end; }
