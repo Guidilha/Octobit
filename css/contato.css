@@ -81,3 +81,23 @@
   resize: vertical;
   min-height: 100px;
 }
+
+.contact-socials svg {
+  width: 20px;
+  height: 20px;
+  color: var(--primary-light);
+  flex-shrink: 0;
+}
+
+/* alinhamento de ícones e texto*/
+.contact-socials a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.contact-socials a:hover {
+  color: var(--primary-light);
+}
