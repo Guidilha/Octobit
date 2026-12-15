@@ -1,3 +1,52 @@
 /* =========================================================
    EQUIPE (Monark — LP-8, LP-9)
    ========================================================= */
+/* espaço entre um setor e outro */
+.team-sector + .team-sector { margin-top: 56px; }
+
+/* nome do setor com a barrinha roxa do lado */
+.team-sector__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-left: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+/* grade onde os cards dos membros vão entrar (5 por linha) */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.member {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 20px;
+  text-align: center;
+  transition: transform var(--transition), border-color var(--transition);
+}
+.member:hover { transform: translateY(-4px); border-color: rgba(155, 93, 229, 0.4); }
+
+/* foto redonda com borda roxa */
+.member__photo {
+  width: 104px; height: 104px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--primary);
+  padding: 3px;
+  background: var(--surface-2);
+}
+
+/* versão com iniciais, para quem ainda não tem foto */
+.member__photo--placeholder {
+  display: grid; place-items: center;
+  font-size: 1.6rem; font-weight: 700;
+  color: var(--primary-light);
+}
+
+.member__name { font-weight: 700; font-size: 1rem; }
+.member__role { color: var(--text-muted); font-size: 0.85rem; }
