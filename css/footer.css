@@ -1,3 +1,52 @@
 /* =========================================================
    FOOTER (Monark — LP-16, LP-17, LP-18)
    ========================================================= */
+.footer { padding: 56px 0 28px; border-top: 1px solid var(--border); }
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+/* redes sociais sempre no canto direito */
+.social { display: flex; gap: 12px; margin-left: auto; }
+
+/* botão redondo de cada rede */
+.social__link {
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: all var(--transition);
+}
+.social__link:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+.footer__logo img { height: 36px; width: auto; }
+
+.footer__text { color: var(--text-muted); font-size: 0.9rem; margin-top: 10px; }
+
+/* linha de direitos autorais, separada por uma linha fina */
+.footer__copy {
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
